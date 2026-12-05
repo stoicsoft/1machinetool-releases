@@ -91,25 +91,35 @@ Recent releases:
 
 ## Screenshots
 
-**Your Mac, in one sentence.** Today opens with a verdict, the one thing worth a look, the readings behind it, and a fix-it toolbox.
+<p align="center"><img src="images/screenshots/01-today-diagnosis.jpg" alt="The Today page: the verdict Your Mac is fine, one thing is worth a look, a finding that Chrome Helper has used 90% CPU for 2 hours with Fix: quit it and Slow it down, cards for CPU, memory, disk and battery, and the fix-it toolbox" width="100%"></p>
+<p align="center"><sub><b>Today.</b> One sentence on how the computer is doing, the finding worth a look with its evidence, and fixes you can undo.</sub></p>
 
-![The Today page: one finding about a busy helper process keeping the Mac awake, with CPU, memory, disk and battery cards](images/today.jpg)
-
-**Ask why, get an answer.** Press ⌥Space, type "why is my mac slow", and the launcher checks six things and explains what it found, with Quit it, Slow it down and Ignore right there.
-
-![The launcher answering "why is my mac slow" in front of its suggestions list](images/ask-why.jpg)
-
-**See what your Mac has been doing.** CPU, memory, energy, network, battery and temperature, read every 30 seconds and kept for 30 days.
-
-![The Monitor page with six charts over the last 24 hours](images/monitor.jpg)
-
-**Free space without deleting anything outright.** See where the space went, pick what is safe to clean, and send it to quarantine.
-
-![The Clean page: a treemap of the disk beside the "Safe to clean" list](images/clean.jpg)
-
-**The whole machine, one click away.** The menu bar panel shows every reading, what is using the most, and quick switches like Keep awake.
-
-![The menu bar panel with CPU, memory, disk, network, battery and temperature](images/menu-bar.jpg)
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="images/ask-why.jpg" alt="The launcher answering why is my mac slow: a CPU chart for Chrome Helper, the evidence beside it, and Quit it, Slow it down and Ignore buttons" width="380"><br><sub><b>Ask why.</b> Type the question into the launcher and it checks the likely causes, explains what it found and offers Quit it, Slow it down or Ignore.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/02-clipboard.jpg" alt="The Clipboard page listing copied text, a link, a screenshot, a PDF, a colour and a shell command, with one text item open beside the list" width="380"><br><sub><b>Clipboard history.</b> Everything you copy, searchable and filtered by type, encrypted on disk, with password fields never recorded.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/03-window-snapping.jpg" alt="The Windows page with snap targets for halves, thirds and quarters, and saved layouts named Desk, Laptop only and Calls" width="380"><br><sub><b>Window snapping.</b> Snap targets with their shortcuts, and saved layouts that come back when the same displays are connected.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/04-power-keep-awake.jpg" alt="The Power page keeping the machine awake until a macOS update finishes downloading, with timed and app-based keep-awake options and the lid-closed mode card" width="380"><br><sub><b>Keep awake.</b> Keep the machine awake for a set time, while an app runs, or until a download or copy finishes.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/05-displays.jpg" alt="The Displays page with brightness, contrast and volume sliders for two displays, presets, Night Shift, Grayscale, True Tone and a saved arrangement" width="380"><br><sub><b>Displays.</b> Brightness, contrast and presets for each display, colour switches, and a saved arrangement.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/06-monitor.jpg" alt="The Monitor page with charts for CPU, memory pressure, energy, network, battery and temperature over 24 hours, and the apps behind the load" width="380"><br><sub><b>Monitor.</b> Readings every 30 seconds, kept for 30 days, with the apps behind the load listed by name.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/07-clean.jpg" alt="The Clean page with a map of what fills the disk and a Safe to clean list adding up to 28.6 GB to move to quarantine" width="380"><br><sub><b>Clean.</b> A map of where the space went and a list of what is safe to clean; anything removed waits 30 days in quarantine.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/08-security-check.jpg" alt="The Security check page: 5 of 8 checks look good, with rows for Firewall, Software updates, App signatures, Disk encryption and Gatekeeper" width="380"><br><sub><b>Security check.</b> Each check says what it found, with the fix or the exact command when something could be better.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/09-network.jpg" alt="The Network page with Wi-Fi quality over 24 hours, signal and speed readings, and a note that the channel gets crowded every evening" width="380"><br><sub><b>Network.</b> Wi-Fi quality over the last day, signal and speed readings, and a plain note when a crowded channel is the cause.</sub></td>
+    <td width="50%" valign="top"><img src="images/menu-bar.jpg" alt="The menu bar panel with CPU, memory, disk, network, battery and temperature, the apps using the most CPU, and Keep awake and Pause clipboard switches" width="380"><br><sub><b>Menu bar panel.</b> Every reading one click away, what is using the most, and quick switches like Keep awake.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/10-vms.jpg" alt="The VMs page with a running macOS machine, stopped Linux machines, a safe point to restore and a list of snapshots" width="380"><br><sub><b>VMs.</b> Guest machines with linked clones, a safe point to go back to, and snapshots.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/11-chat.jpg" alt="A chat with another computer showing Markdown, a code block, two files in transfer with their progress, and the list of machines on the network" width="380"><br><sub><b>Chat.</b> Messages and files of any size between the machines on your network, with no account or server.</sub></td>
+  </tr>
+</table>
 
 ## Updates
 
