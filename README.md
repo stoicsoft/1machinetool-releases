@@ -32,17 +32,17 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v2.0.1](https://github.com/stoicsoft/1machinetool-releases/releases/tag/v2.0.1)**, released December 29, 2026.
+**Latest: [v2.0.2](https://github.com/stoicsoft/1machinetool-releases/releases/tag/v2.0.2)**, released December 29, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1MachineTool_2.0.1_aarch64.dmg`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.1/1MachineTool_2.0.1_aarch64.dmg) | 137 MB |
-| macOS, Intel | [`1MachineTool_2.0.1_x64.dmg`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.1/1MachineTool_2.0.1_x64.dmg) | 143 MB |
-| Windows on Arm, installer | [`1MachineTool_2.0.1_arm64-setup.exe`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.1/1MachineTool_2.0.1_arm64-setup.exe) | 108 MB |
-| Windows installer | [`1MachineTool_2.0.1_x64-setup.exe`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.1/1MachineTool_2.0.1_x64-setup.exe) | 160 MB |
-| Windows, MSI (managed installs) | [`1MachineTool_2.0.1_x64_en-US.msi`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.1/1MachineTool_2.0.1_x64_en-US.msi) | 221 MB |
-| Linux, AppImage | [`1MachineTool_2.0.1_amd64.AppImage`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.1/1MachineTool_2.0.1_amd64.AppImage) | 272 MB |
-| Linux, Debian and Ubuntu (.deb) | [`1MachineTool_2.0.1_amd64.deb`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.1/1MachineTool_2.0.1_amd64.deb) | 217 MB |
+| macOS, Apple silicon | [`1MachineTool_2.0.2_aarch64.dmg`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.2/1MachineTool_2.0.2_aarch64.dmg) | 137 MB |
+| macOS, Intel | [`1MachineTool_2.0.2_x64.dmg`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.2/1MachineTool_2.0.2_x64.dmg) | 143 MB |
+| Windows on Arm, installer | [`1MachineTool_2.0.2_arm64-setup.exe`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.2/1MachineTool_2.0.2_arm64-setup.exe) | 108 MB |
+| Windows installer | [`1MachineTool_2.0.2_x64-setup.exe`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.2/1MachineTool_2.0.2_x64-setup.exe) | 160 MB |
+| Windows, MSI (managed installs) | [`1MachineTool_2.0.2_x64_en-US.msi`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.2/1MachineTool_2.0.2_x64_en-US.msi) | 222 MB |
+| Linux, AppImage | [`1MachineTool_2.0.2_amd64.AppImage`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.2/1MachineTool_2.0.2_amd64.AppImage) | 273 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1MachineTool_2.0.2_amd64.deb`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.2/1MachineTool_2.0.2_amd64.deb) | 217 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `aarch64` DMG for Apple silicon or the `x64` DMG for Intel; both are signed and notarized. VMs need an Apple silicon Mac. The Windows build is early: more modules arrive in later releases, and each page says what works on Windows today. The Windows installers are not code-signed yet, so SmartScreen may stop the first launch: choose **More info**, then **Run anyway**. The Linux builds are for 64-bit PCs and are built and tested on Ubuntu with GNOME; on Wayland, each page says what the session allows. The `.app.tar.gz` files are what the in-app updater downloads.
@@ -50,14 +50,16 @@ On a Mac, pick the `aarch64` DMG for Apple silicon or the `x64` DMG for Intel; b
 Older versions are on the [Releases](https://github.com/stoicsoft/1machinetool-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 2.0.1
+## What's new in 2.0.2
 
-- **A Pro key opens all of 1MachineTool.** Browser and Files stayed on the free plan's limits in 2.0.0, also for people who had paid.
-- **Your coding agents are found again.** Settings › Agents and Computer use said "No AI agent found" on Macs that have Claude Code or Codex, because an app opened from Finder doesn't see…
-- Long commands and file paths in Settings › Agents wrap inside their cards instead of running out of them or under a button.
-- Windows and Linux no longer show words and keys only a Mac has.
+- **One License page.** Settings › License shows your key, how many of its devices are in use, and until when you get updates.
+- **Prices from the store.** The page asks the StoicSoft store for its current prices and bundles, so they are right without an app update.
+- **Your own price for the next app.** With a key, every other StoicSoft app is listed with your discount for owning 1MachineTool, and StoicSoft Complete with what you already paid taken…
+- **Get Pro for the devices you need.** Choose 1MachineTool or a bundle and any number of devices from 1 to 20 before you go to the store.
+- **The chat beside a page is as wide as you like.** Drag its left edge and the page makes room.
+- All limits of the free plan are in one list, for every module, with what you have used today.
 
-[Full release notes](https://github.com/stoicsoft/1machinetool-releases/releases/tag/v2.0.1)
+[Full release notes](https://github.com/stoicsoft/1machinetool-releases/releases/tag/v2.0.2)
 <!-- /release:notes -->
 
 ## Features
