@@ -32,17 +32,17 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.11.1](https://github.com/stoicsoft/1machinetool-releases/releases/tag/v1.11.1)**, released December 8, 2026.
+**Latest: [v2.0.1](https://github.com/stoicsoft/1machinetool-releases/releases/tag/v2.0.1)**, released December 29, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1MachineTool_1.11.1_aarch64.dmg`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v1.11.1/1MachineTool_1.11.1_aarch64.dmg) | 33 MB |
-| macOS, Intel | [`1MachineTool_1.11.1_x64.dmg`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v1.11.1/1MachineTool_1.11.1_x64.dmg) | 31 MB |
-| Windows on Arm, installer | [`1MachineTool_1.11.1_arm64-setup.exe`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v1.11.1/1MachineTool_1.11.1_arm64-setup.exe) | 18 MB |
-| Windows installer | [`1MachineTool_1.11.1_x64-setup.exe`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v1.11.1/1MachineTool_1.11.1_x64-setup.exe) | 21 MB |
-| Windows, MSI (managed installs) | [`1MachineTool_1.11.1_x64_en-US.msi`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v1.11.1/1MachineTool_1.11.1_x64_en-US.msi) | 29 MB |
-| Linux, AppImage | [`1MachineTool_1.11.1_amd64.AppImage`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v1.11.1/1MachineTool_1.11.1_amd64.AppImage) | 111 MB |
-| Linux, Debian and Ubuntu (.deb) | [`1MachineTool_1.11.1_amd64.deb`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v1.11.1/1MachineTool_1.11.1_amd64.deb) | 35 MB |
+| macOS, Apple silicon | [`1MachineTool_2.0.1_aarch64.dmg`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.1/1MachineTool_2.0.1_aarch64.dmg) | 137 MB |
+| macOS, Intel | [`1MachineTool_2.0.1_x64.dmg`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.1/1MachineTool_2.0.1_x64.dmg) | 143 MB |
+| Windows on Arm, installer | [`1MachineTool_2.0.1_arm64-setup.exe`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.1/1MachineTool_2.0.1_arm64-setup.exe) | 108 MB |
+| Windows installer | [`1MachineTool_2.0.1_x64-setup.exe`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.1/1MachineTool_2.0.1_x64-setup.exe) | 160 MB |
+| Windows, MSI (managed installs) | [`1MachineTool_2.0.1_x64_en-US.msi`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.1/1MachineTool_2.0.1_x64_en-US.msi) | 221 MB |
+| Linux, AppImage | [`1MachineTool_2.0.1_amd64.AppImage`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.1/1MachineTool_2.0.1_amd64.AppImage) | 272 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1MachineTool_2.0.1_amd64.deb`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.0.1/1MachineTool_2.0.1_amd64.deb) | 217 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `aarch64` DMG for Apple silicon or the `x64` DMG for Intel; both are signed and notarized. VMs need an Apple silicon Mac. The Windows build is early: more modules arrive in later releases, and each page says what works on Windows today. The Windows installers are not code-signed yet, so SmartScreen may stop the first launch: choose **More info**, then **Run anyway**. The Linux builds are for 64-bit PCs and are built and tested on Ubuntu with GNOME; on Wayland, each page says what the session allows. The `.app.tar.gz` files are what the in-app updater downloads.
@@ -50,12 +50,14 @@ On a Mac, pick the `aarch64` DMG for Apple silicon or the `x64` DMG for Intel; b
 Older versions are on the [Releases](https://github.com/stoicsoft/1machinetool-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.11.1
+## What's new in 2.0.1
 
-- **OpenCode 2 is found when it is installed as `opencode2`.** The OpenCode 2 beta from npm installs the command only under that name, so Settings › AI & commands listed OpenCode as not installed and your coding…
-- **OpenCode 1 always works in the folder 1MachineTool gives it.** Each answer from your coding agent runs in an empty folder set aside for it, but OpenCode 1 could work in another folder instead, such as the one…
+- **A Pro key opens all of 1MachineTool.** Browser and Files stayed on the free plan's limits in 2.0.0, also for people who had paid.
+- **Your coding agents are found again.** Settings › Agents and Computer use said "No AI agent found" on Macs that have Claude Code or Codex, because an app opened from Finder doesn't see…
+- Long commands and file paths in Settings › Agents wrap inside their cards instead of running out of them or under a button.
+- Windows and Linux no longer show words and keys only a Mac has.
 
-[Full release notes](https://github.com/stoicsoft/1machinetool-releases/releases/tag/v1.11.1)
+[Full release notes](https://github.com/stoicsoft/1machinetool-releases/releases/tag/v2.0.1)
 <!-- /release:notes -->
 
 ## Features
