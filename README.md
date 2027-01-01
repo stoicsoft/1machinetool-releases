@@ -32,17 +32,17 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v2.5.0](https://github.com/stoicsoft/1machinetool-releases/releases/tag/v2.5.0)**, released January 1, 2027.
+**Latest: [v2.6.0](https://github.com/stoicsoft/1machinetool-releases/releases/tag/v2.6.0)**, released January 1, 2027.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1MachineTool_2.5.0_aarch64.dmg`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.5.0/1MachineTool_2.5.0_aarch64.dmg) | 139 MB |
-| macOS, Intel | [`1MachineTool_2.5.0_x64.dmg`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.5.0/1MachineTool_2.5.0_x64.dmg) | 144 MB |
-| Windows on Arm, installer | [`1MachineTool_2.5.0_arm64-setup.exe`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.5.0/1MachineTool_2.5.0_arm64-setup.exe) | 110 MB |
-| Windows installer | [`1MachineTool_2.5.0_x64-setup.exe`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.5.0/1MachineTool_2.5.0_x64-setup.exe) | 162 MB |
-| Windows, MSI (managed installs) | [`1MachineTool_2.5.0_x64_en-US.msi`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.5.0/1MachineTool_2.5.0_x64_en-US.msi) | 223 MB |
-| Linux, AppImage | [`1MachineTool_2.5.0_amd64.AppImage`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.5.0/1MachineTool_2.5.0_amd64.AppImage) | 273 MB |
-| Linux, Debian and Ubuntu (.deb) | [`1MachineTool_2.5.0_amd64.deb`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.5.0/1MachineTool_2.5.0_amd64.deb) | 217 MB |
+| macOS, Apple silicon | [`1MachineTool_2.6.0_aarch64.dmg`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.0/1MachineTool_2.6.0_aarch64.dmg) | 139 MB |
+| macOS, Intel | [`1MachineTool_2.6.0_x64.dmg`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.0/1MachineTool_2.6.0_x64.dmg) | 144 MB |
+| Windows on Arm, installer | [`1MachineTool_2.6.0_arm64-setup.exe`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.0/1MachineTool_2.6.0_arm64-setup.exe) | 110 MB |
+| Windows installer | [`1MachineTool_2.6.0_x64-setup.exe`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.0/1MachineTool_2.6.0_x64-setup.exe) | 162 MB |
+| Windows, MSI (managed installs) | [`1MachineTool_2.6.0_x64_en-US.msi`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.0/1MachineTool_2.6.0_x64_en-US.msi) | 223 MB |
+| Linux, AppImage | [`1MachineTool_2.6.0_amd64.AppImage`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.0/1MachineTool_2.6.0_amd64.AppImage) | 273 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1MachineTool_2.6.0_amd64.deb`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.0/1MachineTool_2.6.0_amd64.deb) | 217 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `aarch64` DMG for Apple silicon or the `x64` DMG for Intel; both are signed and notarized. VMs need an Apple silicon Mac. The Windows build is early: more modules arrive in later releases, and each page says what works on Windows today. The Windows installers are not code-signed yet, so SmartScreen may stop the first launch: choose **More info**, then **Run anyway**. The Linux builds are for 64-bit PCs and are built and tested on Ubuntu with GNOME; on Wayland, each page says what the session allows. The `.app.tar.gz` files are what the in-app updater downloads.
@@ -50,16 +50,15 @@ On a Mac, pick the `aarch64` DMG for Apple silicon or the `x64` DMG for Intel; b
 Older versions are on the [Releases](https://github.com/stoicsoft/1machinetool-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 2.5.0
+## What's new in 2.6.0
 
-- **A second style, Minimalist.** Black, white and greys, small corners and an engraving of Lindos over a new tab.
-- **A new tab for working.** In Minimalist a new tab has your sites, pages to go on with, and a card each for Files, Machine, Chats, Computer use and Flows.
-- **A bookmarks bar.** In Minimalist your bookmarks stand under the address field, with the folders you imported.
-- **Enter opens the address you typed.** The first page from your history was opened instead, such as 1devtool.com/docs for 1devtool.com.
-- **A new tab starts with an empty address.** After a web page and then one of the app's own places, a new tab still held the last address, and what you typed was added to its end.
-- **The launcher takes your typing at once.** Its search has the keyboard each time you open Machine › Launcher or the floating launcher, without a click first.
+- **The sea rests when you don't need it.** It stands still while ⌘K (Ctrl+K) is open and when you work in another app, then goes on from where it was.
+- **A new tab doesn't wait for the sea.** The window takes your typing while the first picture is being made.
+- **Smoother resizing.** The picture behind a new tab and the glass are drawn once, when you stop, instead of at every step.
+- **Many open tabs are lighter.** Clicking a tab, loading pages and resizing the window no longer measure every other tab.
+- **No hidden work.** With The sea turned off in Customize, nothing is drawn behind the page.
 
-[Full release notes](https://github.com/stoicsoft/1machinetool-releases/releases/tag/v2.5.0)
+[Full release notes](https://github.com/stoicsoft/1machinetool-releases/releases/tag/v2.6.0)
 <!-- /release:notes -->
 
 ## Features
