@@ -127,17 +127,17 @@ Also here: battery and charge limit, keep awake, Wi-Fi, a security check, sound 
 ## Download
 
 <!-- release:download -->
-**Latest: [v2.6.0](https://github.com/stoicsoft/1machinetool-releases/releases/tag/v2.6.0)**, released January 1, 2027.
+**Latest: [v2.6.1](https://github.com/stoicsoft/1machinetool-releases/releases/tag/v2.6.1)**, released January 2, 2027.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1MachineTool_2.6.0_aarch64.dmg`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.0/1MachineTool_2.6.0_aarch64.dmg) | 139 MB |
-| macOS, Intel | [`1MachineTool_2.6.0_x64.dmg`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.0/1MachineTool_2.6.0_x64.dmg) | 144 MB |
-| Windows on Arm, installer | [`1MachineTool_2.6.0_arm64-setup.exe`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.0/1MachineTool_2.6.0_arm64-setup.exe) | 110 MB |
-| Windows installer | [`1MachineTool_2.6.0_x64-setup.exe`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.0/1MachineTool_2.6.0_x64-setup.exe) | 162 MB |
-| Windows, MSI (managed installs) | [`1MachineTool_2.6.0_x64_en-US.msi`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.0/1MachineTool_2.6.0_x64_en-US.msi) | 223 MB |
-| Linux, AppImage | [`1MachineTool_2.6.0_amd64.AppImage`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.0/1MachineTool_2.6.0_amd64.AppImage) | 273 MB |
-| Linux, Debian and Ubuntu (.deb) | [`1MachineTool_2.6.0_amd64.deb`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.0/1MachineTool_2.6.0_amd64.deb) | 217 MB |
+| macOS, Apple silicon | [`1MachineTool_2.6.1_aarch64.dmg`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.1/1MachineTool_2.6.1_aarch64.dmg) | 139 MB |
+| macOS, Intel | [`1MachineTool_2.6.1_x64.dmg`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.1/1MachineTool_2.6.1_x64.dmg) | 144 MB |
+| Windows on Arm, installer | [`1MachineTool_2.6.1_arm64-setup.exe`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.1/1MachineTool_2.6.1_arm64-setup.exe) | 110 MB |
+| Windows installer | [`1MachineTool_2.6.1_x64-setup.exe`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.1/1MachineTool_2.6.1_x64-setup.exe) | 162 MB |
+| Windows, MSI (managed installs) | [`1MachineTool_2.6.1_x64_en-US.msi`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.1/1MachineTool_2.6.1_x64_en-US.msi) | 223 MB |
+| Linux, AppImage | [`1MachineTool_2.6.1_amd64.AppImage`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.1/1MachineTool_2.6.1_amd64.AppImage) | 273 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1MachineTool_2.6.1_amd64.deb`](https://github.com/stoicsoft/1machinetool-releases/releases/download/v2.6.1/1MachineTool_2.6.1_amd64.deb) | 217 MB |
 <!-- /release:download -->
 
 Older versions are on the [Releases](https://github.com/stoicsoft/1machinetool-releases/releases) page. On your phone: [iPhone](https://apps.apple.com/app/1machinetool/id6835759907) and [Android](https://play.google.com/store/apps/details?id=com.stoicsoft.onemachinetool), both free.
@@ -167,15 +167,16 @@ Older versions are on the [Releases](https://github.com/stoicsoft/1machinetool-r
 It needs macOS 13 or later, Windows 10 or 11, or 64-bit Linux. Linux is tested on Ubuntu with GNOME. Virtual machines on a Mac need Apple silicon.
 
 <!-- release:notes -->
-## What's new in 2.6.0
+## What's new in 2.6.1
 
-- **The sea rests when you don't need it.** It stands still while ⌘K (Ctrl+K) is open and when you work in another app, then goes on from where it was.
-- **A new tab doesn't wait for the sea.** The window takes your typing while the first picture is being made.
-- **Smoother resizing.** The picture behind a new tab and the glass are drawn once, when you stop, instead of at every step.
-- **Many open tabs are lighter.** Clicking a tab, loading pages and resizing the window no longer measure every other tab.
-- **No hidden work.** With The sea turned off in Customize, nothing is drawn behind the page.
+- **Files, Chats, Machine and Computer use in the toolbar.** One press opens the place where you left it, and a second press opens its first page.
+- **Choose what stands there.** Settings › General › Places in the toolbar sets which places you see, in what order, and with names or icons only.
+- **The compass shows what the app can do.** It opens a picture of each place with some of its pages, what is running now and your recent tabs.
+- **More room for the address in a small window.** The names beside it shrink to icons when the window is narrow, so the address stays readable.
+- **Enter opens the address you typed, also while a page is loading.** The loading page could put its own address back in the field.
+- **The launcher keeps your typing after a click.** A click beside its search field took the keyboard away, and what you typed next was lost.
 
-[Full release notes](https://github.com/stoicsoft/1machinetool-releases/releases/tag/v2.6.0)
+[Full release notes](https://github.com/stoicsoft/1machinetool-releases/releases/tag/v2.6.1)
 <!-- /release:notes -->
 
 ## Let your own agent use it
